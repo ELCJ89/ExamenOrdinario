@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            border-style: solid;
+            width: 40vh;
+            border-radius: 10px;
+        }
+
+        .punto{
+            height: 5vh;
+            width: 5vh;
+            background-color: black;
+            border-radius: 30px;
+        }
+
+        .arriba{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            justify-items: center;
+            align-items: center;
+            padding: 5px;
+        }
+
+        .abajo{
+            border-left: solid;
+            display: grid;
+            grid-template-columns: 1fr;
+            justify-items: center;
+            align-items: center;
+        }
+
+        .arriba1{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            justify-items: center;
+            align-items: center;
+            padding: 5px;
+        }
+
+        .abajo1{
+            border-left: solid;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .alto1 {
+            padding: 5px;
+        }
+
+        .bajo1 {
+            justify-self: end;
+            align-self: end;
+            padding: 5px;
+        }
+
+        .arriba2{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            justify-items: center;
+            align-items: center;
+            padding: 5px;
+        }
+
+        .abajo2{
+            border-left: solid;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+
+        .medio2 {
+            justify-self: center;
+            align-self: center;
+        }
+
+        .arriba3{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+        
+        .abajo3{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            justify-items: center;
+            align-items: center;
+            padding: 5px;
+            border-left: solid;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="arriba">
+            <div class="alto">
+                <div class="punto"></div>
+                <br>
+                <div class="punto"></div>
+            </div>
+            <div class="medio">
+                <div class="punto"></div>
+            </div>
+            <div class="bajo">
+                <div class="punto"></div>
+                <br>
+                <div class="punto"></div>
+            </div>
+        </div>
+
+        <div class="abajo">
+            <div class="punto"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="arriba1">
+            <div class="alto">
+                <div class="punto"></div>
+                <br>
+                <div class="punto"></div>
+            </div>
+            <div class="bajo">
+                <div class="punto"></div>
+                <br>
+                <div class="punto"></div>
+            </div>
+        </div>
+
+        <div class="abajo1">
+            <div class="alto1">
+                <div class="punto"></div>
+            </div>
+            <div class="bajo1">
+                <div class="punto"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="arriba2">
+            <div class="alto">
+                <div class="punto"></div>
+                <br>
+                <div class="punto"></div>
+            </div>
+            <div class="medio">
+                <div class="punto"></div>
+                <br>
+                <div class="punto"></div>
+            </div>
+            <div class="bajo">
+                <div class="punto"></div>
+                <br>
+                <div class="punto"></div>
+            </div>
+        </div>
+
+        <div class="abajo2">
+            <div class="alto1">
+                <div class="punto"></div>
+            </div>
+            <div class="medio2">
+                <div class="punto"></div>
+            </div>
+            <div class="bajo1">
+                <div class="punto"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="arriba3">
+            <div class="alto1">
+                <div class="punto"></div>
+            </div>
+            <div class="medio2">
+                <div class="punto"></div>
+            </div>
+            <div class="bajo1">
+                <div class="punto"></div>
+            </div>
+        </div>
+
+        <div class="abajo3">
+            <div class="alto">
+                <div class="punto"></div>
+                <br>
+                <div class="punto"></div>
+            </div>
+            <div class="bajo">
+                <div class="punto"></div>
+                <br>
+                <div class="punto"></div>
+            </div>
+        </div>
+    </div>
+</html>

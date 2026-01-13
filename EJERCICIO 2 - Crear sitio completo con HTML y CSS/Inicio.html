@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+        .div1{
+            text-align: center;
+            width: 100%;
+            padding-top: 10vh;
+            padding-bottom: 10vh;
+            background-color: rgb(255, 162, 162);
+        }
+
+        h1, h2{
+            font-family: monospace;
+        }
+
+        .row img{
+            width: 90%;
+            height: auto;
+            display: block;
+        }
+
+        .ha{
+            display: flex; 
+            justify-content: center; 
+            flex-direction: column;
+            align-items: center;
+            height: 100%;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .caja{
+            background-color: rgb(245, 206, 206);
+            display: flex;
+        }
+
+        .leche, .azucar, .huevo {
+            justify-content: center;
+        }
+
+        .tp{
+            text-align: center;
+            padding: 30px;
+        }
+    </style>
+</head>
+<body id="arriba">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary " data-bs-theme="light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="Inicio.html">
+                <img src="Heladopng.png" width="30vh">HELADERIA MAZAPAN</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="Sabores.html">SABORES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Establecimientos.html">INGREDIENTES</a>
+                    </li>    
+                    <li class="nav-item">
+                        <a class="nav-link" href="Acerca.html">ACERCA DE NOSOTROS</a>
+                    </li>    
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="div1">
+        <h1>HELADERIA MAZAPAN</h1>
+        <h3>DONDE LOS HELADOS SE HACEN REALIDAD</h3>
+    </div>
+
+    <div class="caja p-0">
+        <div class="row">
+            <div class="col-5">
+                <img src="helado1.webp">
+            </div>
+            <div class="col-7 ha">
+                <h1>HELADERIA MAZAPAN ES LA MEJOR TIENDA DE HELADOS DE TODO EL MUNDO.</h1>
+                <a class="btn btn-primary" href="Sabores.html" role="button">SABORES</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="caja p-0">
+        <div class="row" style="background-color: rgb(187, 187, 255);">
+            <div class="col-7 ha">
+                <h1>NUESTROS HELADOS SON SUPER RICOS, ECONOMICOS Y DIETETICOS.</h1>
+                <a class="btn btn-primary" href="Establecimientos.html" role="button">INGREDIENTES</a>
+            </div>
+            <div class="col-5">
+                <img src="niño.webp">
+            </div>
+        </div>
+    </div>
+
+    <div class="caja p-0">
+        <div class="row">
+            <div class="col-5">
+                <img src="claudia.webp">
+            </div>
+            <div class="col-7 ha">
+                <h1>HASTA CLAUDIA APRUEBA NUESTROS HELADOS, YA QUE NO TIENE NINGUN SELLO. HASTA HABLO DE ELLOS POR LA MAÑANERA. </h1>
+                <a class="btn btn-primary" href="Acerca.html" role="button">QUIENES SOMOS</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="tp">
+        <a href="#arriba">IR A ARRIBA</a>
+    </div>
+</body>
+</html>

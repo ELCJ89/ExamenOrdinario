@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paises</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <script>
+        async function mostrar(region){
+            const conteiner = document.getElementById('paises');
+            
+            const url = `https://restcountries.com/v3.1/region/${region}?fields=name,flags,capital`; 
+
+            conteiner.innerHTML = `<div class="text-center p-5">
+                                      <div class="spinner-border text-primary" role="status">
+                                          <span class="visually-hidden">Cargando...</span>
+                                      </div>
+                                      <p class="mt-2">Cargando países de ${region}...</p>
+                                  </div>`;
+                const resp = await fetch(url);
+                const data = await resp.json();
+
+                let info = '';
+                for (const item of data) {
+                    const capitalName = item.capital?.[0] || 'N/A';
+
+                    let cartapaises = `
+                        <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex align-items-stretch">
+                            <div class="card w-100 shadow-sm">
+                                <img src="${item.flags.png}" class="card-img-top" alt="Bandera de ${item.name.common}" style="height: 150px; object-fit: cover;">
+                                <div class="card-body">
+                                    <h5 class="card-title">${item.name.common}</h5>
+                                    <p class="card-text">Nombre oficial: ${item.name.official}</p>
+                                    <p class="card-text">Capital: ${capitalName}</p>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    info += cartapaises;
+                }
+                conteiner.innerHTML = info;
+            } 
+        
+        async function mostrarTodas(){
+            const conteiner = document.getElementById('paises');
+            
+            const url = `https://restcountries.com/v3.1/all?fields=name,flags,capital`; 
+
+            conteiner.innerHTML = `<div class="text-center p-5">
+                                      <div class="spinner-border text-primary" role="status">
+                                          <span class="visually-hidden">Cargando...</span>
+                                      </div>
+                                  </div>`;
+                const resp = await fetch(url);
+                const data = await resp.json();
+                let info = '';
+                for (const item of data) {
+                    const capitalName = item.capital?.[0] || 'N/A';
+
+                    let cartapaises = `
+                        <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex align-items-stretch">
+                            <div class="card w-100 shadow-sm">
+                                <img src="${item.flags.png}" class="card-img-top" alt="Bandera de ${item.name.common}" style="height: 150px; object-fit: cover;">
+                                <div class="card-body">
+                                    <h5 class="card-title">${item.name.common}</h5>
+                                    <p class="card-text">Nombre oficial: ${item.name.official}</p>
+                                    <p class="card-text">Capital: ${capitalName}</p>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    info += cartapaises;
+                }
+                conteiner.innerHTML = info;
+        }
+        
+        function Limpiar(){
+            const conteiner = document.getElementById('paises');
+            conteiner.innerHTML = '<p class="text-muted">Selecciona una región para ver los países.</p>'
+        }
+
+    </script>
+
+</head>
+<body>
+    <div class="container my-4">
+        <h1 class="mb-4">Paises</h1>
+        <div class="row">
+            <div class="col-3">
+                <div class="dropdown mb-4">
+                    <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Selecciona una Región
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" onclick="mostrar('Europe')">Europa</a></li>
+                        <li><a class="dropdown-item" onclick="mostrar('Asia')">Asia</a></li>
+                        <li><a class="dropdown-item" onclick="mostrar('Americas')">América</a></li>
+                        <li><a class="dropdown-item" onclick="mostrar('Africa')">África</a></li>
+                        <li><a class="dropdown-item" onclick="mostrar('Oceania')">Oceanía</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="dropdown mb-4">
+                    <button class="btn btn-primary" type="button" onclick="mostrarTodas()">
+                        Todas las Regiones
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+            <button class="btn btn-primary" type="button" onclick="Limpiar()">
+                Limpiar
+            </button>
+
+        <div class="row" id="paises">
+            <p class="text-muted">Selecciona una región para ver los países.</p>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

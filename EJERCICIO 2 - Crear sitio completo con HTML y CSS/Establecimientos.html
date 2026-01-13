@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+        body{
+            background-color: #ffffff;
+        }
+
+        .leche{
+            background-color: rgb(255, 255, 255);
+        }
+
+        .azucar{
+            background-color: rgb(66, 66, 28);
+        }
+
+        .huevo{
+            background-color: rgb(22, 21, 21);
+        }
+
+        .link{
+            text-align: center;
+        }
+
+        .infot{
+            color: rgb(255, 255, 255);
+        }
+
+        .leche .info,
+        .azucar .info,
+        .huevo .info{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .leche .img,
+        .azucar .img,
+        .huevo .img{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary " data-bs-theme="light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="Inicio.html">
+                <img src="Heladopng.png" width="30vh">HELADERIA MAZAPAN</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="Sabores.html">SABORES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Establecimientos.html">INGREDIENTES</a>
+                    </li>    
+                    <li class="nav-item">
+                        <a class="nav-link" href="Acerca.html">ACERCA DE NOSOTROS</a>
+                    </li>    
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="leche mb-3">
+        <div class="row">
+            <div class="img col-6">
+                <img src="leche.jpg" width="50%">
+            </div>
+            <div class="info col-6">
+                <h1>LECHE: USAMOS LA LECHE DE MAS ALTA CALIDAD, SIENDO LA QUE USAMOS NUTRILECHE</h1>
+            </div>
+        </div>
+    </div>
+
+    <div class="azucar mb-3">
+        <div class="row">
+            <div class="img col-6">
+                <img src="azucar.webp">
+            </div>
+            <div class="info col-6">
+                <h1 class="infot">AZUCAR: PARA LA CREACION DE NUESTROS HELADOS USAMOS AZUCAR MORENA</h1>
+            </div>
+        </div>
+    </div>
+
+    <div class="huevo mb-3">
+        <div class="row">
+            <div class="img col-6">
+                <img src="huevo.webp">
+            </div>
+            <div class="info col-6">
+                <h1 class="infot">HUEVOS: USAMOS HUEVOS DE TORTUGA PARA EL PROCESO DE NUESTROS HELADOS</h1>
+            </div>
+        </div>
+    </div>
+    
+    <div class="link mt-3 mb-3">
+        <a href="Inicio.html">IR AL INICIO</a>  
+    </div>
+
+</body>
+</html>
